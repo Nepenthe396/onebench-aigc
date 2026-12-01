@@ -5,6 +5,13 @@
   "title": "世界卫生组织",
   "items": [
     {
+      "id": "who-zh-urn:uuid:34fe9bf9-0ee2-4c7f-a773-03aa71c7b847",
+      "title": "麻疹死亡人数已降至历史最低水平，但免疫差距威胁到进一步取得进展",
+      "meta": "世界卫生组织 · 2026/11/27",
+      "url": "https://www.who.int/zh/news-room/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "publishedAt": "2026-11-27T16:06:49.000Z"
+    },
+    {
       "id": "who-zh-urn:uuid:ca21a04d-ec12-40ad-ae23-40cf60a94f3a",
       "title": "世界卫生组织总干事访问海地，宣布提供100万美元支持关键医疗设备",
       "meta": "世界卫生组织 · 2026/11/26",
@@ -136,15 +143,8 @@
       "meta": "世界卫生组织 · 2026/10/29",
       "url": "https://www.who.int/zh/news-room/29-10-2026-announcement-of-candidates-for-the-position-of-who-director-general",
       "publishedAt": "2026-10-29T10:18:03.000Z"
-    },
-    {
-      "id": "who-zh-urn:uuid:e8c9cbfe-d565-47c3-b86d-6b121fd08373",
-      "title": "世卫组织与ENHYPEN组合携手激励全球年轻献血者",
-      "meta": "世界卫生组织 · 2026/10/23",
-      "url": "https://www.who.int/zh/news-room/23-10-2026-who-and-enhypen-join-efforts-to-inspire-young-blood-donors-globally",
-      "publishedAt": "2026-10-23T08:40:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-30T11:41:19.691Z",
+  "updatedAt": "2026-12-01T02:15:23.037Z",
   "provider": "OneBench 公共资讯快照"
 }
