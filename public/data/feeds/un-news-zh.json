@@ -5,6 +5,27 @@
   "title": "联合国新闻",
   "items": [
     {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143289",
+      "title": "联合国难民署2027年募捐呼吁获创纪录15.87亿美元承诺",
+      "meta": "联合国新闻 · 2026/12/1",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143289",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143288",
+      "title": "联合国开发计划署警告：全球人类发展进程受阻 最贫穷国家落后最严重",
+      "meta": "联合国新闻 · 2026/12/1",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143288",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143287",
+      "title": "黎巴嫩：联合国人权报告指控以色列犯有战争罪和危害人类罪",
+      "meta": "联合国新闻 · 2026/12/1",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143287",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
       "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143285",
       "title": "联合国发出行动呼吁：获得治疗是终结艾滋病的关键",
       "meta": "联合国新闻 · 2026/11/30",
@@ -192,29 +213,8 @@
       "meta": "联合国新闻 · 2026/11/24",
       "url": "https://news.un.org/feed/view/zh/story/2026/11/1143258",
       "publishedAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143257",
-      "title": "全球抗艾滋病进展面临威胁 资金削减可能导致疫情卷土重来",
-      "meta": "联合国新闻 · 2026/11/24",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143257",
-      "publishedAt": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143249",
-      "title": "【专题报道】从温暖家庭到赋能产业：COP31释放全球地热发展潜力",
-      "meta": "联合国新闻 · 2026/11/23",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143249",
-      "publishedAt": "2026-11-23T12:00:00.000Z"
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/11/1143255",
-      "title": "古特雷斯：必须将声援巴勒斯坦人民付诸行动 推动实现“两国方案”",
-      "meta": "联合国新闻 · 2026/11/23",
-      "url": "https://news.un.org/feed/view/zh/story/2026/11/1143255",
-      "publishedAt": "2026-11-23T12:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-01T19:31:28.963Z",
+  "updatedAt": "2026-12-02T16:12:20.781Z",
   "provider": "OneBench 公共资讯快照"
 }
