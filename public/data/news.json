@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:55:44.763Z",
-  "expiresAt": "2026-12-30T17:55:44.763Z",
+  "generatedAt": "2026-12-30T23:41:48.097Z",
+  "expiresAt": "2026-12-31T05:41:48.097Z",
   "provider": "OneBench 公共资讯快照",
   "sources": [
     {
@@ -32,14 +32,14 @@
   ],
   "items": [
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757471.shtml",
-      "title": "新疆福海冷水鱼“游”向广阔市场",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-31/10757639.shtml",
+      "title": "学会这样呼吸，睡眠质量都悄悄变好了！但3类人不适合",
       "category": "综合",
-      "summary": "中新网乌鲁木齐12月30日电 (袁鹏冲)走进新疆阿勒泰地区福海县泽瑞通食品有限公司车间内，一条条乌伦古湖冷水鱼经过清洗、去骨、成型、速冻等工序，变身鱼丸、鱼肠以及各类分割鱼品。",
+      "summary": "深呼吸能调节情绪、疏肝理脾",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757471.shtml",
-      "publishedAt": "2026-12-30T11:54:53.000Z",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757639.shtml",
+      "publishedAt": "2026-12-30T23:34:23.000Z",
       "tags": [
         "国内",
         "社会",
@@ -50,14 +50,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757467.shtml",
-      "title": "两部门：推动汽车、动力电池企业优化账期管理",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+      "title": "金饰克价一天降20元 这类产品销量大增",
       "category": "综合",
-      "summary": "中新网北京12月30日电 为贯彻落实党中央、国务院决策部署，落实《关于加强中小企业回款难问题治理有关工作的通知》《关于推动汽车企业规范供应商账款支付 优化账期管理的通知》有关工作要求，工业和信息化部近期会同市场监管总局，组织第三方机构专家赴比亚迪、赛力斯、上汽集团、欣旺达、中创新航等企业，现场开展推动重点企业优化账期管理专题督导调研，调查企业货款支付方式、管",
+      "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757467.shtml",
-      "publishedAt": "2026-12-30T11:52:01.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+      "publishedAt": "2026-12-30T23:30:45.000Z",
       "tags": [
         "国内",
         "社会",
@@ -68,14 +68,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757462.shtml",
-      "title": "北京通州站开通运营一周年 累计发送旅客近百万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
+      "title": "冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
       "category": "综合",
-      "summary": "中新网北京12月30日电 (贾天勇 孙露菲)12月30日，坐落于北京城市副中心综合交通枢纽内的北京通州站迎来开通运营一周年。一年来，车站累计安全发送旅客97.7万人次。",
+      "summary": "真相来了丨冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757462.shtml",
-      "publishedAt": "2026-12-30T11:51:53.000Z",
+      "url": "https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
+      "publishedAt": "2026-12-30T23:26:51.000Z",
       "tags": [
         "国内",
         "社会",
@@ -86,14 +86,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757465.shtml",
-      "title": "演唱会票根、来沪车票变“优惠券” 上海浦东商圈迎跨年消费热潮",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
+      "title": "北上追雪 南下避寒 全国铁路今日启动元旦假期运输",
       "category": "综合",
-      "summary": "中新网上海12月30日电 (记者 李姝徵)看完跨年演唱会，凭票根可在周边商场享受消费优惠；搭乘飞机、火车来沪迎新，手中的机票、车票也能派上用场。随着2027年元旦临近，上海浦东世博前滩商圈借力“票根经济”，将演出、旅游客流引向餐饮、购物等消费场景。",
+      "summary": "元旦假期临近，全国铁路12月31日起启动元旦假期运输。铁路部门预计，元旦当日将迎来客流高峰，客流以旅游流、探亲流为主。在加大运力投放的同时，铁路升级雪具托运、车票与景区票务联动等特色服务，进一步激活冬日文旅消费市场。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757465.shtml",
-      "publishedAt": "2026-12-30T11:51:49.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757635.shtml",
+      "publishedAt": "2026-12-30T23:23:51.000Z",
       "tags": [
         "国内",
         "社会",
@@ -104,14 +104,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757481.shtml",
-      "title": "受权发布丨中华人民共和国反间谍法实施条例",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
+      "title": "受大雾影响 海南海口“三港”已停运",
       "category": "综合",
-      "summary": "新华社北京12月30日电",
+      "summary": "海口市交通运输局12月31日1时发布停运通告：受琼州海峡大雾影响，海口新海港、秀英港和铁路南港已停运，预计停运持续至12月31日中午，具体复运时间将通过“海口发布”“琼州海峡轮渡管家”“铁路轮渡”等微信公众号发布。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757481.shtml",
-      "publishedAt": "2026-12-30T11:46:01.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757634.shtml",
+      "publishedAt": "2026-12-30T23:22:15.000Z",
       "tags": [
         "国内",
         "社会",
@@ -122,14 +122,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757474.shtml",
-      "title": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+      "title": "以旧换新、贷款贴息，2027如何实施？",
       "category": "综合",
-      "summary": "新华社北京12月30日电 国务院总理李强日前签署国务院令，公布《中华人民共和国反间谍法实施条例》(以下简称《条例》)，自2027年2月1日起施行。《条例》共6章46条，主要规定了以下内容。",
+      "summary": "新闻1＋1丨以旧换新、贷款贴息，2027如何实施？",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757474.shtml",
-      "publishedAt": "2026-12-30T11:40:16.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+      "publishedAt": "2026-12-30T23:17:46.000Z",
       "tags": [
         "国内",
         "社会",
@@ -140,14 +140,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757460.shtml",
-      "title": "元旦假期上海口岸出入境客流预计达32.8万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+      "title": "寒潮+大风双预警！部分地区降温将超18℃",
       "category": "综合",
-      "summary": "中新网上海12月30日电(陈静曹乃文)2027年元旦假期(1月1日至3日)将至，上海边检总站方面30日披露，元旦假期，上海口岸预计出入境旅客数32.8万人次，日均10.9万人次，较去年元旦假期增长13.9%。",
+      "summary": "中央气象台12月31日6时继续发布寒潮蓝色预警和大风蓝色预警，详情如下：",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757460.shtml",
-      "publishedAt": "2026-12-30T11:33:18.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757632.shtml",
+      "publishedAt": "2026-12-30T23:14:50.000Z",
       "tags": [
         "国内",
         "社会",
@@ -158,14 +158,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757458.shtml",
-      "title": "（文化中国行）从展柜到旷野 七千年河姆渡“活”在当下",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/iframe/2026/12-31/10757631.shtml",
+      "title": "12月31日新闻早报",
       "category": "综合",
-      "summary": "中新网宁波12月30日电 题：从展柜到旷野 七千年河姆渡“活”在当下",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757458.shtml",
-      "publishedAt": "2026-12-30T11:32:16.000Z",
+      "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10757631.shtml",
+      "publishedAt": "2026-12-30T23:04:45.000Z",
       "tags": [
         "国内",
         "社会",
@@ -176,14 +176,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757445.shtml",
-      "title": "各地陆续推出新政 住房公积金惠民红利不断释放",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+      "title": "金正恩：2027年要更加重视发展同中国的关系",
       "category": "综合",
-      "summary": "今年以来，各地不断推出住房公积金惠民新政，住房公积金的使用范围越来越广，助力百姓住房消费支出从“购房”“租房”向“修房”“养房”拓展。",
+      "summary": "据朝鲜方面30日消息，朝鲜劳动党总书记、国务委员长金正恩29日说，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757445.shtml",
-      "publishedAt": "2026-12-30T11:30:58.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+      "publishedAt": "2026-12-30T23:00:15.000Z",
       "tags": [
         "国内",
         "社会",
@@ -194,14 +194,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757454.shtml",
-      "title": "云南跨境电力贸易规模稳居全国第一",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
+      "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
       "category": "综合",
-      "summary": "中新网昆明12月30日电 (罗婕)记者12月30日从云南省能源局获悉，近日召开的2027年全省能源工作会议上提到，该省预计全年完成跨境电力贸易超82亿千瓦时，同比增长70.9%，跨国电力贸易规模稳居全国第一。",
+      "summary": "2027年度个人所得税专项附加扣除信息确认",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757454.shtml",
-      "publishedAt": "2026-12-30T11:27:12.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
+      "publishedAt": "2026-12-30T22:48:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -212,14 +212,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757453.shtml",
-      "title": "西藏2026年落实水利投资91.5亿元",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-31/10757628.shtml",
+      "title": "2027，这些体育赛事值得期待",
       "category": "综合",
-      "summary": "中新社拉萨12月30日电 (记者 江飞波)西藏自治区官方12月30日举行新闻发布会介绍，西藏“十五五”水利储备项目567个，规划总投资430亿元(人民币，下同)。2026年全口径落实水利投资91.5亿元，超额完成年度80亿元任务目标。",
+      "summary": "2027，这些体育赛事值得期待(体育大看台)",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757453.shtml",
-      "publishedAt": "2026-12-30T11:27:08.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757628.shtml",
+      "publishedAt": "2026-12-30T22:46:16.000Z",
       "tags": [
         "国内",
         "社会",
@@ -230,14 +230,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-30/10757457.shtml",
-      "title": "【好评中国】一年99次里的中国“问天”精气神",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+      "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
       "category": "综合",
-      "summary": "国家航天局数据显示，2026 年，我国航天发射次数达到 99 次，创历史新高。2026 年，载人航天任务稳步推进。神舟二十三、二十四号载人飞船成功发射，来自香港特别行政区的航天员黎家盈首次飞天，巴基斯坦航天员穆罕默德#12539;齐尚#12539;阿里成为首位进入中国空间站的外籍航天员，首次中外航天员联合飞行顺利完成。",
+      "summary": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757457.shtml",
-      "publishedAt": "2026-12-30T11:26:40.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+      "publishedAt": "2026-12-30T22:44:00.000Z",
       "tags": [
         "国内",
         "社会",
@@ -248,14 +248,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757449.shtml",
-      "title": "中国支付清算协会回应黑客借AI攻击：企业端财务系统遭零星攻击",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
+      "title": "CBA常规赛：迪亚洛绝平三分球助山西加时赢下“卡位战”",
       "category": "综合",
-      "summary": "中新社北京12月30日电 (陶思阅)近日，网络黑客借助AI(人工智能)攻击全球金融系统，有银企直连业务端口遭到入侵，企业账户资金被盗。中国支付清算协会12月30日表示，支付机构未接入企业与银行机构间的直连付款通道。初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。",
+      "summary": "中新社太原12月31日电 (记者 胡健)12月30日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第20轮，山西汾酒队凭借外援迪亚洛的绝平三分球将比赛拖入加时，最终以118比107战胜北京控股队，收获4连胜的同时，也赢下本轮的关键“卡位战”。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757449.shtml",
-      "publishedAt": "2026-12-30T11:25:56.000Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
+      "publishedAt": "2026-12-30T22:43:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -266,14 +266,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757451.shtml",
-      "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+      "title": "欧盟《反森林砍伐条例》正式实施",
       "category": "综合",
-      "summary": "中新社北京12月30日电 据中国海警局消息，中国海警局新闻发言人姜略表示，12月30日，中国海警三门舰编队依据《中华人民共和国海警法》等中国法律，位中国台湾岛以东海域开展常态化执法巡查。",
+      "summary": "中新社布鲁塞尔12月30日电 (记者 德永健)经过数次延期和修改，欧盟《反森林砍伐条例》30日正式实施，要求投放欧盟市场的肉牛奶牛、咖啡、大豆等商品不得牵涉森林砍伐或森林退化。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757451.shtml",
-      "publishedAt": "2026-12-30T11:25:16.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+      "publishedAt": "2026-12-30T22:33:22.000Z",
       "tags": [
         "国内",
         "社会",
@@ -284,14 +284,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757450.shtml",
-      "title": "国铁广州局元旦假期预计送客1230万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
       "category": "综合",
-      "summary": "中新社广州12月30日电 (郭军 许青青)国铁广州局30日通报称，2027年铁路元旦假期运输自12月31日起至次年1月4日止，该局预计发送旅客1230万人次，日均246万人次，总发送量同比增加45万人次、增长3.8%；其中1月1日为客流最高峰，预计发送308万人次，同比增加13.8万人次、增长4.7%，将刷新元旦单日客流纪录，假期总发送量也将创下历史新高。",
+      "summary": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757450.shtml",
-      "publishedAt": "2026-12-30T11:25:12.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+      "publishedAt": "2026-12-30T17:02:27.000Z",
       "tags": [
         "国内",
         "社会",
@@ -302,14 +302,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-30/10757456.shtml",
-      "title": "好评中国丨一组岁末数据，读懂大国稳健向上之势",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+      "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
       "category": "综合",
-      "summary": "□丁铁",
+      "summary": "2026年12月30日是香港艺人梅艳芳逝世23周年，挚友刘培基及香港组合“草蜢”成员先后在社交平台发文，以旧照、影片寄托哀思。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757456.shtml",
-      "publishedAt": "2026-12-30T11:24:19.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
+      "publishedAt": "2026-12-30T16:42:47.000Z",
       "tags": [
         "国内",
         "社会",
@@ -320,14 +320,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757448.shtml",
-      "title": "2026年9月末中国外债余额为25731亿美元",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
+      "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
       "category": "综合",
-      "summary": "中新社北京12月30日电 (陶思阅)中国国家外汇管理局12月30日公布的最新外债数据显示，截至2026年9月末，中国全口径(含本外币)外债余额为25731亿美元，较2026年6月末增长749亿美元，增幅为3%。",
+      "summary": "当地时间30日，美国总统特朗普称，他与俄罗斯总统普京刚刚进行了通话。双方讨论了有关俄乌战事的问题。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757448.shtml",
-      "publishedAt": "2026-12-30T11:23:29.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
+      "publishedAt": "2026-12-30T16:09:11.000Z",
       "tags": [
         "国内",
         "社会",
@@ -338,14 +338,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-30/10757452.shtml",
-      "title": "多国公布年度汉字 一字折射一岁世情",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
+      "title": "App生成个人年度报告会否泄露隐私？背后是怎样的互动策略？",
       "category": "综合",
-      "summary": "中新社北京12月30日电 (记者 门睿)年终岁尾，多国公布年度汉字，以一字之义讲述过去一年世态民情。",
+      "summary": "年终岁末，当你打开常用的外卖、音乐或出行App，一份为你专属生成的“个人年度报告”很可能已经悄然上线，它记录着你过去一年的消费习惯、音乐品味和足迹地图，也有越来越多的人选择把它晒在社交平台，当作过去一年的数字总结。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757452.shtml",
-      "publishedAt": "2026-12-30T11:21:57.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
+      "publishedAt": "2026-12-30T16:02:45.000Z",
       "tags": [
         "国内",
         "社会",
@@ -356,14 +356,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757447.shtml",
-      "title": "市场监管总局发布4项食品补充检验方法",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
+      "title": "元旦高速不免费 三个短时出行高峰要注意→",
       "category": "综合",
-      "summary": "记者今天了解到，市场监管总局针对食品安全监管执法中发现的非法添加物质，发布4项食品补充检验方法。",
+      "summary": "记者从交通运输部了解到，元旦假期七座及以下小型客车通行正常收取通行费，三个短时出行高峰要注意。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757447.shtml",
-      "publishedAt": "2026-12-30T11:15:45.000Z",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
+      "publishedAt": "2026-12-30T16:02:25.000Z",
       "tags": [
         "国内",
         "社会",
@@ -374,14 +374,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757441.shtml",
-      "title": "将台湾种植的中草药改名“台草药”？国台办：荒唐可笑",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+      "title": "乌官员称乌俄预计1月7日再交换被俘人员",
       "category": "综合",
-      "summary": "中新社北京12月30日电 (记者 张晓曦 陈建新)新任民进党籍云林县县长称，希望将台湾种植的中药草改名为“台医药草”或“台草药”。国务院台办发言人朱凤莲12月30日对此指出，民进党当局为了谋“独”政治私利，已到毫无底线、荒唐可笑的地步，必遭两岸同胞反对和抵制。",
+      "summary": "乌克兰最高拉达“人民公仆”党议会党团主席、乌方谈判代表阿拉哈米亚12月30日在社交媒体发布消息称，乌俄双方已就大规模被俘人员交换第三阶段达成最终协议，计划于2027年1月7日各自交换500名被俘人员。阿拉哈米亚说，在释放乌克兰平民的问题上也取得了实质性进展，乌方将适时向公众通报后续安排。(总台记者 王晋燕)",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757441.shtml",
-      "publishedAt": "2026-12-30T11:10:33.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+      "publishedAt": "2026-12-30T15:49:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -392,14 +392,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/gn/2026/12-30/10757440.shtml",
-      "title": "福建省委原常委、省纪委原书记魏晓奎被查",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+      "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
       "category": "综合",
-      "summary": "中新社北京12月30日电 中国官方30日通报，福建省委原常委、省纪委原书记魏晓奎涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+      "summary": "中新社马尼拉12月30日电 (记者 周璟)据菲律宾媒体30日报道，菲律宾农业部最新数据表示，持续性厄尔尼诺现象已造成该国农业损失约111.5亿比索(约合1.74亿美元)，超过36万名农民和渔民受到影响。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757440.shtml",
-      "publishedAt": "2026-12-30T11:09:18.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+      "publishedAt": "2026-12-30T15:28:41.000Z",
       "tags": [
         "国内",
         "社会",
@@ -410,14 +410,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757437.shtml",
-      "title": "2027年元旦假期进出京客流总量料近千万人次",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dxw/2026/12-30/10757599.shtml",
+      "title": "东西问丨中外专家论道“文明的力量”",
       "category": "综合",
-      "summary": "中新网北京12月30日电 (记者 吕少威)记者30日从北京市交通委获悉，2027年元旦假期期间，北京市民短途出游、近郊冰雪游、探亲访友等出行需求较为旺盛，交通运行将呈现“前出后进、热点集中、短途为主”的特征，预计“八站两场”、热门景区商圈、冰雪景区及滑雪场等重点区域周边交通压力较大。预计假期进出京客流总量998.27万人次，日均332.99万人次，较去年同期",
+      "summary": "中新社记者 韩禹 徐皇冠",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757437.shtml",
-      "publishedAt": "2026-12-30T11:08:34.000Z",
+      "url": "https://www.chinanews.com.cn/dxw/2026/12-30/10757599.shtml",
+      "publishedAt": "2026-12-30T15:26:13.000Z",
       "tags": [
         "国内",
         "社会",
@@ -428,14 +428,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/ll/2026/12-30/10757443.shtml",
-      "title": "【好评中国·新角色】田埂上的“新”答卷",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
+      "title": "新年将至 多地年宵花热销 监管护航安心购",
       "category": "综合",
-      "summary": "浙江丽水缙云，无人驾驶的智能收割机开进“巴掌田”“鸡窝地”，轻轻拨动摇杆，机器便在形状不规则的田块中爬坡过坎、灵活转身，收割、脱粒一气呵成。杭州淳安，“云采”采收无人机飞入高山核桃林，机械振动沿枝条传递，一颗颗饱满的山核桃应声落下。在乡村田野，越来越多种地能手不再只凭经验看天吃饭，而是背着数据、驾着云端，把农业生产做得更精细、更高效。",
+      "summary": "新年临近，山东菏泽郓城县年宵花消费持续升温。花卉市场、门店和种植基地迎来销售旺季，当地市场监管部门同步展开专项监管，规范经营秩序。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757443.shtml",
-      "publishedAt": "2026-12-30T11:05:42.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
+      "publishedAt": "2026-12-30T15:21:56.000Z",
       "tags": [
         "国内",
         "社会",
@@ -446,14 +446,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757442.shtml",
-      "title": "长三角铁路2027年寒假学生票预售期外预约服务上线",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+      "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
       "category": "综合",
-      "summary": "记者12月30日从中国铁路上海局集团有限公司(以下简称上铁集团)获悉，2027年寒假学生票预售期外预约服务目前已开放办理，学生旅客可登录12306手机客户端相关服务入口进行预约操作。",
+      "summary": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757442.shtml",
-      "publishedAt": "2026-12-30T11:00:22.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+      "publishedAt": "2026-12-30T15:20:28.000Z",
       "tags": [
         "国内",
         "社会",
@@ -464,14 +464,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757439.shtml",
-      "title": "上海虹桥机场启用“浦东机场值机中心” 实现双向跨场值机",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
+      "title": "潮起香江启新程——2026年香港书写由治及兴新答卷",
       "category": "综合",
-      "summary": "12月30日，设在上海虹桥机场的“浦东机场值机中心”正式投运。这是继11月2日设在浦东机场的“虹桥机场值机服务柜台”启用后，上海两场跨场值机服务从单向延伸升级为双向贯通。旅客在上海两大机场间中转更加高效便捷，上海国际航空枢纽一体化运营、协同化建设进一步深入。",
+      "summary": "新华社香港12月30日电题：潮起香江启新程——2026年香港书写由治及兴新答卷",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757439.shtml",
-      "publishedAt": "2026-12-30T10:48:45.000Z",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
+      "publishedAt": "2026-12-30T15:18:26.000Z",
       "tags": [
         "国内",
         "社会",
@@ -482,14 +482,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/jk/2026/12-30/10757435.shtml",
-      "title": "国家呼吸区域医疗中心落地哈尔滨 筑起“家门口”的呼吸健康屏障",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
+      "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
       "category": "综合",
-      "summary": "中新网哈尔滨12月30日电(记者 刘璐)“国家布局建设呼吸区域医疗中心，是落实健康优先战略、应对呼吸疾病这一重大公共卫生问题的重要举措。”12月29日，中日友好医院黑龙江医院(国家呼吸区域医疗中心)在哈尔滨医科大学附属第二医院正式开诊。中国工程院院士、国家呼吸医学中心管委会主任王辰在开诊仪式上表示，中心建设要把握医学发展新趋势，推动由单病向共病、由疾病向健康",
+      "summary": "由中国社科院生态文明研究所和中国气象局国家气候中心联合编写的《应对气候变化报告(2026)》29日在北京发布。《报告》指出，受全球气候变暖叠加超强厄尔尼诺影响，当前极端气候事件频发，全球气候治理面临系统性挑战。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757435.shtml",
-      "publishedAt": "2026-12-30T10:44:57.000Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
+      "publishedAt": "2026-12-30T15:15:32.000Z",
       "tags": [
         "国内",
         "社会",
@@ -500,32 +500,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757434.shtml",
-      "title": "2026，世界从中国“空箱而来，满载而归”",
-      "category": "综合",
-      "summary": "视频：2026，世界爱上中式生活来源：中国新闻网",
-      "source": "中国新闻网",
-      "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757434.shtml",
-      "publishedAt": "2026-12-30T10:42:53.000Z",
-      "tags": [
-        "国内",
-        "社会",
-        "财经",
-        "教育",
-        "健康"
-      ],
-      "hot": false
-    },
-    {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml",
+      "id": "chinanews-scroll-http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215281.shtml",
       "title": "景德镇宋元青白瓷展在北京开幕 431件（套）展品诠释“唯我青白”",
       "category": "综合",
-      "summary": "中新网北京12月30日电 (记者 徐婧)“唯我青白——景德镇宋元青白瓷展”30日在首都博物馆开幕。展览由中国博物馆协会陶瓷专业委员会发起，汇集全国10余家文博单位的珍贵馆藏，共展出文物及标本431件(套)，并重点呈现国内近年公布的相关考古成果。",
+      "summary": "",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml",
-      "publishedAt": "2026-12-30T10:37:08.000Z",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215281.shtml",
+      "publishedAt": "2026-12-30T15:15:00.000Z",
       "tags": [
         "国内",
         "社会",
@@ -536,14 +518,14 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/sh/2026/12-30/10757436.shtml",
-      "title": "“雪漂”来了！年轻人正扎堆前往阿勒泰",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-30/10757612.shtml",
+      "title": "日本有识之士：必须正视侵略历史 警惕重蹈战争覆辙",
       "category": "综合",
-      "summary": "拖着雪板箱落地，坐上缆车，一路晃到将军山山顶。滑完雪，正好赶上“夕阳派对”；天快黑了，再慢慢下山，回民宿睡觉。",
+      "summary": "日本政府12月正式通过新版“安保三文件”，决定大幅提升防卫费，提出进一步强化所谓“对敌基地攻击能力”，并计划建造可垂直发射远程导弹的新型潜艇。日方以“安保”为幌子扩军备武，严重背离日方承诺的“专守防卫”原则。",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757436.shtml",
-      "publishedAt": "2026-12-30T10:35:52.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757612.shtml",
+      "publishedAt": "2026-12-30T15:13:52.000Z",
       "tags": [
         "国内",
         "社会",
@@ -554,20 +536,56 @@
       "hot": false
     },
     {
-      "id": "chinanews-scroll-https://www.chinanews.com.cn/txy/2026/12-30/10757428.shtml",
-      "title": "吴克群协助护送抗日老兵骨灰返乡遭嘲讽 国台办回应",
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml",
+      "title": "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”",
       "category": "综合",
-      "summary": "中新社北京12月30日电 (记者 陈建新 朱贺)台湾歌手吴克群协助护送抗日老兵骨灰返回大陆老家，在机场移交骨灰时下跪以表达尊重，遭台官员嘲讽“膝盖软”“戏子就是戏子”。国务院台办发言人朱凤莲12月30日应询表示，刻薄评论台湾同胞的善举，尽显冷漠和傲慢。",
+      "summary": "全球@中国|2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”",
       "source": "中国新闻网",
       "sourceId": "chinanews-scroll",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757428.shtml",
-      "publishedAt": "2026-12-30T10:32:28.000Z",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml",
+      "publishedAt": "2026-12-30T15:12:28.000Z",
       "tags": [
         "国内",
         "社会",
         "财经",
         "教育",
         "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "chinanews-scroll-https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
+      "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
+      "category": "综合",
+      "summary": "中新网呼和浩特12月30日电 题：电往东送，厂往西来：内蒙古想把绿电变成产业",
+      "source": "中国新闻网",
+      "sourceId": "chinanews-scroll",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
+      "publishedAt": "2026-12-30T15:08:53.000Z",
+      "tags": [
+        "国内",
+        "社会",
+        "财经",
+        "教育",
+        "健康"
+      ],
+      "hot": false
+    },
+    {
+      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143425",
+      "title": "古特雷斯呼吁立即无条件释放被胡塞武装任意拘留的联合国人员",
+      "category": "国际",
+      "summary": "联合国秘书长古特雷斯周三发表声明，呼吁也门胡塞事实上的当局立即无条件释放所有被任意拘留的联合国和人道主义人员，并允许对所有被拘留人员进行无障碍探视，提供适当的医疗护理，确保他们定期与家人联系。",
+      "source": "联合国新闻",
+      "sourceId": "un-news-zh",
+      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143425",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "tags": [
+        "国际",
+        "公共政策",
+        "教育",
+        "健康",
+        "环境"
       ],
       "hot": false
     },
@@ -609,7 +627,7 @@
       "id": "bbc-zh-https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad#0",
       "title": "譚秦東去世：鴻茅藥酒舊案再引中國網民悼念與反思",
       "category": "国际",
-      "summary": "譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
+      "summary": "醫生譚秦東離世引起中國社會廣泛關注，不少人感到婉惜，網民亦湧入曾涉事的鴻茅藥酒的電商平台評論區留言，當年警方跨省抓捕一事再次被重新討論。",
       "source": "BBC 中文",
       "sourceId": "bbc-zh",
       "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
@@ -1705,24 +1723,6 @@
       "source": "联合国新闻",
       "sourceId": "un-news-zh",
       "url": "https://news.un.org/feed/view/zh/story/2026/12/1143394",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "tags": [
-        "国际",
-        "公共政策",
-        "教育",
-        "健康",
-        "环境"
-      ],
-      "hot": false
-    },
-    {
-      "id": "un-news-zh-https://news.un.org/zh/story/2026/12/1143393",
-      "title": "国际海事组织谴责针对商船袭击 推进无人船舶安全规则制定",
-      "category": "国际",
-      "summary": "刚刚结束的国际海事组织海事安全委员会会议谴责了针对国际航运的袭击，并批准了无人船舶安全规则经验积累阶段的实施框架。此外，委员会还审议了打击海盗的区域合作，并通过了多项海事安全和航运监管修正案。",
-      "source": "联合国新闻",
-      "sourceId": "un-news-zh",
-      "url": "https://news.un.org/feed/view/zh/story/2026/12/1143393",
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "tags": [
         "国际",
